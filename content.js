@@ -14,7 +14,7 @@
   if (window.__WQXT_PPT_DOWNLOADER__) return;
   window.__WQXT_PPT_DOWNLOADER__ = true;
 
-  const VERSION = '1.1.0';
+  const VERSION = '1.2.0';
   const state = {
     slides: [],
     source: '正在检测…',

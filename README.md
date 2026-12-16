@@ -2,6 +2,8 @@
 
 一个 **Microsoft Edge / Chrome 扩展**，把问渠学堂课程回放左侧的 PPT 幻灯片一次性下载为 ZIP 压缩包或 PDF 文档。
 
+> 本项目为 [Yanbing-A/wqxt-ppt-downloader](https://github.com/Yanbing-A/wqxt-ppt-downloader) 的独立维护 Fork，保留原作者署名与上游仓库；本仓库在其基础上新增内容去重、PDF 导出与导出文件名增强并独立演进。
+
 适用页面：
 
 ```text
